@@ -7,7 +7,7 @@
   },
   "item": [
     {
-      "name": "http://localhost:8080/chat",
+      "name": "Single Model Chat",
       "request": {
         "method": "POST",
         "header": [],
@@ -29,6 +29,66 @@
           "port": "8080",
           "path": [
             "chat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Multi Model Chat - GenAi",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"prompt\": \"hi\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/multi-model/chat/genai",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "multi-model",
+            "chat",
+            "genai"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Multi Model Chat - OpenAi",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"prompt\": \"hi\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/multi-model/chat/openai",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "multi-model",
+            "chat",
+            "openai"
           ]
         }
       },

@@ -8,3 +8,12 @@ spring:
         api-key: ${GOOGLE_GENAI_API_KEY}
         chat:
           model: gemini-helium
+
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      #chat:
+      #  model: gpt-3.5-turbo
+
+    chat:
+      client:
+        enabled: false
